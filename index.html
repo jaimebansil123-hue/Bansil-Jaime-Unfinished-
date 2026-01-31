@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.0.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animation.css">
+    <link rel="shortcut icon" href="/images/logonako.png" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+
+    <title>Jaime Portfolio</title>
+</head>
+<body>
+    <section class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">
+                <span class="navlogocircle">J</span>
+                <span class="navlogoname">Jaime Bansil</span>
+            </a>
+
+            <div class="nav-menu" id="navmenu">
+            <span class="navtitle">Menu</span>
+            <h3 class="navname">Jaime</h3>
+    
+            <ul class="navlist">
+                <li class="navitem">
+                    <a href="#home" class="navlink">Home</a>
+                </li>
+                <li class="navitem">
+                    <a href="#AboutMe" class="navlink">About Me</a>
+                </li>
+                <li class="navitem">
+                    <a href="#Project" class="navlink">Project</a>
+                </li>
+                <li class="navitem">
+                    <a href="#Services" class="navlink">Services</a>
+                </li>
+                <li class="navitem">
+                    <a href="#Contact" class="navlink">Contact Us</a>
+                </li>
+            </ul>
+            
+            <div class="nav_close" id="nav-close"><i class="ri-close-line"></i></div>
+        </div>
+        <div class="nav_buttons">
+            <div class="nav_toggle" id="nav-toggle">
+                <i class="ri-menu-line"></i>
+            </div>
+        </div>
+        </nav>
+    </section>
+
+<!--===== MAIN  =====-->
+
+    <main class="main">
+        
+    <section class="home section" id="home">
+        <div class="home__container container grid">
+            <h1 class="home__name">
+                Jaime Bansil
+            </h1>
+            <div class="homeperfil">
+                <div class="home__image">
+                    <img src="images/picnako.jpg" alt="image" class="home__img">
+                    <div class="homeshadow"></div>
+                    <img src="images/random-lines.svg" alt="" class="home_line">
+                    
+                    <div class="geometric-box"></div>
+
+                </div>
+                <div class="home__social">
+                    <a href="" target="_blank" class="home__social_link">
+                        <i class="ri-facebook-line"></i>
+                    </a>
+                    <a href="" target="_blank" class="home__social_link">
+                        <i class="ri-github-fill"></i>
+                    </a>
+                    <a href="" target="_blank" class="home__social_link">
+                        <i class="ri-linkedin-fill"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="homeinfo">
+                <p class="home_des">
+                    Hello! <b>I'm Jaime Ortiz</b>, a passionate web developer with a knack
+                     for creating engaging 
+                    and user-friendly websites. With a strong foundation in HTML, CSS
+                
+                    <button class="home_scroll">Let's Talk</button>
+                </p>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!--===== ABOUT Sakoa =====-->
+    <section class="AboutMe section" id="AboutMe">
+         <!-- Section Divider -->
+    <div class="section__divider"></div>
+        <div class="aboutme__container container grid">
+            <div class="aboutme__perfil">
+                <div class="aboutme__image">
+                    <img src="images/picnako2.jpg" alt="about me image" class="aboutme__img">
+                    <div class="aboutme__shadow"></div>
+                    
+                </div>
+            </div>
+
+            <div class="aboutme__info">
+                <h2 class="section__title-2">
+                    <span>About Me</span>
+                </h2>
+                <p class="aboutme__description">
+                    I'm a passionate <b>Frontend Developer</b> with a strong foundation in web development. 
+                    I specialize in creating responsive, user-friendly websites that combine beautiful design 
+                    with functional code.
+                </p>
+
+                <div class="aboutme__skills">
+                    <h3 class="aboutme__skills-title">My Skills</h3>
+                    <div class="skills__grid">
+                        <div class="skill__item">
+                            <i class="ri-html5-fill"></i>
+                            <p>HTML5</p>
+                        </div>
+                        <div class="skill__item">
+                            <i class="ri-css3-fill"></i>
+                            <p>CSS3</p>
+                        </div>
+                        <div class="skill__item">
+                            <i class="ri-javascript-fill"></i>
+                            <p>JavaScript</p>
+                        </div>
+                        <div class="skill__item">
+                            <i class="ri-database-2-line"></i>
+                            <p>SQL</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--===== SERVICES =====-->
+    <div class="container2">
+        <div class="left-section">
+            <h1>Work Process</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla porttis eget velit non, laoreet imperdiet orci. Mauris ultrices eget lorem ac vestibulum. Suspendis imperdiet.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla porttis eget velit non.</p>
+        </div>
+
+        <div class="cards-grid">
+            <div class="process-card" data-step="1">
+                <div class="icon-wrapper purple">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                    </svg>
+                </div>
+                <h3>1. Research</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla purut arcu.</p>
+            </div>
+
+            <div class="process-card" data-step="2">
+                <div class="icon-wrapper light-purple">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                    </svg>
+                </div>
+                <h3>2. Analyze</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla purut arcu.</p>
+            </div>
+
+            <div class="process-card" data-step="3">
+                <div class="icon-wrapper light-purple">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"></path>
+                    </svg>
+                </div>
+                <h3>2. Design</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla purut arcu.</p>
+            </div>
+
+            <div class="process-card" data-step="4">
+                <div class="icon-wrapper light-purple">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                    </svg>
+                </div>
+                <h3>4. Launch</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla purut arcu.</p>
+            </div>
+        </div>
+    </div>
+
+        
+    </section>
+
+    <!--===== PROJECTS =====-->
+    <section class="Project section" id="Project">
+        <div class="section__divider2"></div>
+
+        <h2 class="section__title-1">
+            <span>My Projects</span>
+        </h2>
+
+        <div class="projectscontainer container grid">
+            <div class="projectcard">
+                <div class="project__image">
+                    <img src="images/picnako.jpg" alt="Project 1" class="project__img">
+                </div>
+                <div class="projectcontent">
+                    <h3 class="project__title">Project One</h3>
+                    <p class="project__description">A responsive website built with HTML, CSS, and JavaScript. Features a modern design with smooth animations and user-friendly interface.</p>
+                    <div class="project__tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <a href="#" class="project__link">
+                        View Project <i class="ri-arrow-right-line"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="projectcard">
+                <div class="project__image">
+                    <img src="images/picnako2.jpg" alt="Project 2" class="project__img">
+                </div>
+                <div class="projectcontent">
+                    <h3 class="project__title">Project Two</h3>
+                    <p class="project__description">An e-commerce platform with advanced filtering and product management. Built with React and integrated with a backend API for seamless shopping experience.</p>
+                    <div class="project__tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                    <a href="#" class="project__link">
+                        View Project <i class="ri-arrow-right-line"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="projectcard">
+                <div class="project__image">
+                    <img src="images/picnako.jpg" alt="Project 3" class="project__img">
+                </div>
+                <div class="projectcontent">
+                    <h3 class="project__title">Project Three</h3>
+                    <p class="project__description">A data visualization dashboard with real-time updates. Displays analytics and metrics with interactive charts and customizable widgets.</p>
+                    <div class="project__tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">CSS</span>
+                    </div>
+                    <a href="#" class="project__link">
+                        View Project <i class="ri-arrow-right-line"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+        <div class="MoreBtn">
+            <button class="more-projects-button">More Projects</button>
+
+    </section>
+    <section class="cta">
+    <div class="cta__container container">
+        <h2 class="cta__title">Do you have Project Idea? <br> Let's discuss your project!</h2>
+        <p class="cta__description">
+            There are many variations of passages of Lorem Ipsum available, 
+            but the majority have suffered alteration.
+        </p>
+        
+        <a href="#" class="cta__button">
+            Let's work Together <i class="ri-arrow-right-line"></i>
+        </a>
+    </div>
+
+    <div class="section__divider"></div>
+</section>
+
+    <!--===== SERVICES =====--> 
+    <section class="services section" id="Services">
+    <div class="services__container container grid">
+        <div class="services__data">
+            <h2 class="services__title">What I do?</h2>
+            <p class="services__description">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                Nulla purus arcu, varius eget velit non, laoreet imperdiet orci.
+            </p>
+            <a href="#" class="button">Say Hello!</a>
+        </div>
+
+        <div class="services__content grid">
+            <div class="services__card active-card">
+                <h3 class="services__card-title">User Experience (UX)</h3>
+                <p class="services__card-description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                    Nulla purus arcu, varius eget velit non.
+                </p>
+            </div>
+
+            <div class="services__card">
+                <h3 class="services__card-title">User Interface (UI)</h3>
+                <p class="services__card-description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                    Nulla purus arcu, varius eget velit non.
+                </p>
+            </div>
+
+            <div class="services__card">
+                <h3 class="services__card-title">Web Development</h3>
+                <p class="services__card-description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                    Nulla purus arcu, varius eget velit non.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="contact" id="Contact">
+    <div class="contact__wrapper section__wrapper">
+        <div class="contact__container grid">
+            <div class="contact__info">
+                <h2 class="contact__title">Let's discuss your Project</h2>
+                <p class="contact__text">
+                    There are many variations of passages of Lorem Ipsu available, 
+                    but the majority have suffered alte.
+                </p>
+
+                <div class="contact__list">
+                    <div class="contact__card">
+                        <i class="ri-map-pin-line"></i>
+                        <div>
+                            <h4 class="contact__card-title">Address:</h4>
+                            <p class="contact__card-data">New Mexico 31134</p>
+                        </div>
+                    </div>
+
+                    <div class="contact__card">
+                        <i class="ri-mail-line"></i>
+                        <div>
+                            <h4 class="contact__card-title">My Email:</h4>
+                            <p class="contact__card-data">jaimebansil123@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact__form" id="contact-form">
+                <div class="form__inputs">
+                    <input type="text" name="user_name" placeholder="Name*" class="form__field" required>
+                    <input type="email" name="user_email" placeholder="Email*" class="form__field" required>
+                </div>
+                <input type="text" name="subject" placeholder="Subject*" class="form__field">
+                <textarea name="message" placeholder="Message*" class="form__field form__msg" required></textarea>
+                
+                <button type="submit" class="btn__purple" id="submit-btn">
+                    Submit <i class="ri-send-plane-line"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer__wrapper section__wrapper">
+        <div class="footer__container grid">
+            <div class="footer__content">
+                <h2 class="footer__logo">JB <span>Jaime</span></h2>
+                <p class="footer__description">
+                    Creating Lorem Ipsum HHAHa <br> experience with a focus on results.
+                </p>
+            </div>
+
+            <div class="footer__social">
+                <a href="https://facebook.com" target="_blank" class="footer__social-link">
+                    <i class="ri-facebook-fill"></i>
+                </a>
+                <a href="https://github.com" target="_blank" class="footer__social-link">
+                    <i class="ri-github-fill"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="footer__social-link">
+                    <i class="ri-linkedin-box-fill"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer__info">
+            <ul class="footer__links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <span class="footer__copy">
+                &#169; 2026 Jaime. All rights reserved.
+            </span>
+        </div>
+    </div>
+</footer>
+
+    </main>
+        
+    
+    <script src="script.js"></script>
+    <script src="animation.js"></script>
+</body>
+</html>
